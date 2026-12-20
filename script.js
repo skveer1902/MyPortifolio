@@ -20,17 +20,17 @@ const defaultData = {
         title: "AI/ML Engineer • LLM Applications & Agents • Full-Stack Developer",
         image: "assets/portrait.png",
         links: {
-            resume: "https://drive.google.com/file/d/1SkS6x7WPKm8V24tSGFd2VYqTX0RN6C0D/view?usp=sharing",
+            resume: "assets/Subhash_Krishna_Veer_Buddhi_Resume.pdf",
 
             contact: "#contact",
             projects: "#projects"
         }
     },
-    about: "I've watched AI grow from research papers into tools people use every day, and I've been hooked the whole way. Building with it is the career I want.\n\nToday I'm an AI/ML Engineer at Rebecca Everlene Trust Company, turning recommendation engines, retrieval-augmented chatbots and generative content pipelines into features real people use. Outside work I build agents: Job Hunt Assistant is an MCP server and Claude agent that finds jobs, scores my CV against them and drafts cover letters I approve.\n\nI care about AI people can trust. In one project, I made an AI decision-making system treat different groups of people far more fairly, shrinking the gap between them by 95%. My background in security testing means I think about what can go wrong before it ships. I hold a Master's in Computer Science from UNC Charlotte, where I also taught graduate Machine Learning.",
+    about: "I've watched AI grow from research papers into tools people use every day, and I've been hooked the whole way. Building with it is the career I want.\n\nToday I'm an AI/ML Engineer at Rebecca Everlene Trust Company, turning recommendation engines, retrieval-augmented chatbots and generative content pipelines into features real people use. Outside work I build agents: Job Hunt Assistant is an MCP server and Claude agent that finds jobs, scores my CV against them and drafts cover letters I approve.\n\nI care about AI people can trust. In a team project, we made an AI loan-approval system treat male and female applicants far more fairly, shrinking the gap between them by 95%. My background in security testing means I think about what can go wrong before it ships. I hold a Master's in Computer Science from UNC Charlotte, where I also taught graduate Machine Learning.",
     education: [
         {
             degree: "Master of Science in Computer Science",
-            school: "UNC Charlotte, USA",
+            school: "University of North Carolina at Charlotte · Concentration: Artificial Intelligence",
             gpa: "GPA: 3.6/4.0",
             date: "Aug 2024 – Dec 2025",
             logo: "assets/logos/uncc.png",
@@ -38,8 +38,8 @@ const defaultData = {
             coursework: "*Machine Learning, *Deep Reinforcement Learning, *Transformers, *NLP, *Applied AI, *Bias Mitigation, *Algorithms and Data Structures, *Data Security and Privacy, Parallel Computing, Principles of Information Security, Software Systems Development and Integration, Visual Analytics, VAPT, Front-End & Full-Stack Development, SDLC, Product Lifecycle Management"
         },
         {
-            degree: "Bachelor of Technology in Computer Science",
-            school: "VNR Vignana Jyothi Institute of Engineering & Technology, India",
+            degree: "Bachelor of Technology in Computer Science and Engineering",
+            school: "VNR Vignana Jyothi Institute of Engineering and Technology, Hyderabad · Specialization: Cyber Security",
             gpa: "GPA: 3.3/4.0",
             date: "Dec 2020 – May 2024",
             logo: "assets/logos/vnrvjiet.png",
@@ -56,26 +56,24 @@ const defaultData = {
             location: "Remote",
             date: "Apr 2026 – Present",
             details: [
-                "Built a modular Python recommendation engine with rule-based filtering, personalized ranking, nutritional goal matching and allergen-aware retrieval.",
-                "Designed a retrieval-augmented generation (RAG) recipe chatbot using embeddings, cosine similarity and hybrid vector + keyword retrieval for grounded recommendations.",
-                "Built NLP preprocessing (tokenization, stopword removal, normalization, keyword standardization) and added 50+ standardized recipes.",
-                "Created a configurable educational content-generation pipeline with structured prompts, automated quality scoring, safety guardrails and human review; 36 songs generated and evaluated offline.",
-                "Integrated AI services into a full-stack app with Python, FastAPI, Node.js, Express.js, React, TypeScript and MongoDB.",
-                "Evaluated GPT and Claude models for content generation and researched AI music platforms, licensing and costs."
+                "Built a human-in-the-loop generative AI pipeline (FastAPI, Claude, OpenAI) that turns approved medical facts into educational songs for children aged 4–10; in testing, all 36 songs it produced passed every safety check.",
+                "Added guardrails so no unsafe content ships: medical-accuracy validation, 16 child-safety rule groups, weighted quality scoring, a 3-revision cap and mandatory human approval; delivered ~6,900 lines of Python with 142 passing tests.",
+                "Co-designed a RAG recipe chatbot (embeddings, cosine similarity, allergen filtering) and a Python recommendation service with the team for a family recipe app, and grew its seed dataset from 10 to 65 standardized, allergen-tagged recipes.",
+                "Built NLP preprocessing (tokenization, stopword removal, text normalization, allergen alias mapping) for recipe retrieval, and compared GPT and Claude for content generation with engineering, UX/UI and PM teams."
             ]
         },
         {
-            title: "Graduate Teaching Assistant – Machine Learning",
+            title: "Graduate Teaching Assistant – Machine Learning (ITCS 6156)",
             company: "University of North Carolina at Charlotte",
             logo: "assets/logos/uncc.png",
             mono: "UNCC",
             location: "Charlotte, NC, USA",
             date: "Aug 2025 – Dec 2025",
             details: [
-                "Supported instruction for graduate and PhD students in Machine Learning by simplifying complex topics in deep learning, reinforcement learning, and model evaluation.",
-                "Designed and graded programming assignments (Python, TensorFlow, SQL, Scikit-Learn).",
-                "Held weekly office hours, reducing student debugging time by 30%.",
-                "Collaborated with faculty on curriculum enhancements."
+                "Taught ML lectures when the professor was away, built lecture slides, and answered questions in office hours and online.",
+                "Wrote assignments, quizzes and exam questions, and built autograders and starter code in Python, TensorFlow and scikit-learn.",
+                "Proctored and graded exams, assignments and projects, handled regrade requests and plagiarism checks, and kept the gradebook.",
+                "Mentored project teams, helped students set up Python, Jupyter and GPU environments, and updated course materials each term."
             ]
         },
         {
@@ -99,12 +97,12 @@ const defaultData = {
             image: "assets/JobHunt.png",
             accent: "#7c8cff",
             description: "An MCP server and Claude agent for the job search: scores your CV against any posting, finds and ranks openings, reads job-alert and application emails, and drafts cover letters you approve.",
-            tech: ["Python", "MCP", "Claude Agent SDK", "FastAPI", "Gmail API", "SQLite", "GitHub Actions"],
+            tech: ["Python", "FastAPI", "MCP", "Claude Agent SDK", "Gemini API", "Gmail API", "SQLite", "GitHub Actions"],
             details: [
-                "Deterministic, unit-tested CV scoring (0–100) with matched skills, gaps and required years.",
-                "Searches Greenhouse, Lever, Ashby, Remotive and Adzuna; parses LinkedIn, Indeed and ZipRecruiter alerts.",
-                "Tracks applications from inbox emails onto a drag-and-drop board with reply and interview rates.",
-                "Cover letters drafted with Claude from CV facts only, saved after human approval; SSRF-safe fetching."
+                "MCP server with 15 tools and a Claude Agent SDK agent that score a CV 0–100 against job postings and rank openings from five sources (Greenhouse, Lever, Ashby, Remotive, Adzuna), showing matched and missing skills.",
+                "Read-only Gmail parses LinkedIn, Indeed and ZipRecruiter job alerts and auto-tracks applications by classifying confirmation, interview, offer and rejection emails across six hiring platforms.",
+                "LLM-written cover letters stay behind a human approval step; SSRF attacks are blocked even after redirects.",
+                "169 pytest tests running in GitHub Actions CI, plus a 30-day chart of application activity and status history."
             ],
             github: "https://github.com/skveer1902/Job-Hunt-Assistant",
             website: "",
@@ -127,16 +125,15 @@ const defaultData = {
             demo: ""
         },
         {
-            title: "FairRL Pipeline to Mitigate Statistical Bias",
+            title: "FairRL: Reducing Bias with Reinforcement Learning (Team Project)",
             image: "assets/FairRL.png",
             accent: "#00c7e6",
-            description: "A fairness-aware reinforcement learning pipeline that reduces demographic bias in AI decision-making systems using Double-DQN and constraint-based optimization.",
-            tech: ["Python", "Deep Reinforcement Learning", "Double-DQN"],
+            description: "A team project to reduce gender bias in loan-style approval decisions on the UCI Adult dataset, using a fairness-aware Double DQN with Integrated Gradients to explain each decision.",
+            tech: ["Python", "Deep Reinforcement Learning", "Double DQN", "Integrated Gradients"],
             details: [
-                "Trained Double-DQN on UCI Adult dataset and used Integrated Gradients to expose gender bias.",
-                "Applied fairness-aware reward shaping with constraint-based optimization.",
-                "Reduced demographic-parity gap by 95% and equal-opportunity gap by 87%.",
-                "Balanced fairness performance with acceptable reward trade-offs."
+                "Fairness-aware Double DQN with prioritized replay, curriculum learning and Integrated Gradients to explain each approval decision.",
+                "Cut the demographic-parity gap by 95% and the equal-opportunity gap by 87%, trading some accuracy (0.94 to 0.74) for much fairer decisions between male and female applicants.",
+                "My part: dataset preprocessing and fairness evaluation with demographic parity and equal opportunity metrics."
             ],
             github: "https://github.com/skveer1902/FairRL.git",
             website: "",
@@ -165,10 +162,9 @@ const defaultData = {
             description: "A machine learning-based intrusion detection system achieving 96% accuracy in identifying cyber threats across IoT networks using advanced feature selection.",
             tech: ["Python", "ANN", "CNN", "LSTM", "Random Forest"],
             details: [
-                "Built IDS to detect cyber threats across IoT datasets (TON-IoT, NSL-KDD, UNSW).",
-                "Used PPGO for feature selection, improving detection accuracy by 15%.",
-                "Achieved 96% detection accuracy.",
-                "Developed real-time visualization dashboard for administrators."
+                "Trained ANN, CNN, LSTM and Random Forest detectors on TON-IoT, NSL-KDD and UNSW data, reaching 96% accuracy.",
+                "Applied PPGO feature selection to the network traffic features, raising detection accuracy by 15 percentage points.",
+                "Built a real-time dashboard that alerts administrators to the threats the models detect."
             ],
             github: "https://github.com/skveer1902/IDS-IOT.git",
             website: "",
@@ -218,10 +214,10 @@ const defaultData = {
     skills: {
         "Programming Languages & Databases": ["Python", "C", "C++", "C#", "Java", "JavaScript", "SQL", "HTML/CSS", "MySQL", "PostgreSQL", "MongoDB", "SQLite", "TypeScript"],
         "Frameworks & Libraries": ["PyTorch", "TensorFlow", "Scikit-Learn", "FastAPI", "NumPy", "React.js", "Next.js", "Node.js", "Flask", "Express.js", "pandas", "SQLAlchemy", ".NET"],
-        "AI, LLMs & Agents": ["LLMs", "RAG", "Embeddings & Vector Search", "MCP (Model Context Protocol)", "Claude Agent SDK", "Prompt Engineering", "GPT-4o", "Claude", "Gemini", "NLP"],
+        "AI, LLMs & Agents": ["LLMs", "AI Agents", "RAG", "LangChain", "LangGraph", "Fine-Tuning", "Embeddings & Vector Search", "MCP (Model Context Protocol)", "Claude Agent SDK", "Prompt Engineering", "GPT-4o", "Claude", "Gemini", "NLP"],
         "Machine Learning & Data Science": ["Data Preparation", "Feature Engineering", "EDA", "Data Visualization", "ANN", "CNN", "LSTM", "Reinforcement Learning", "BERT", "T5", "GPT-4o", "GPT-3.5", "Claude", "Random Forest", "Gradient Boosting"],
-        "Tools & Paradigms": ["Git", "GitHub", "VSCode", "Jupyter Notebook", "REST APIs", "CI/CD Pipelines", "GitHub Actions", "Docker", "pytest", "Power BI", "Figma", "Tableau", "Agile", "Project Management"],
-        "Cloud Platforms": ["AWS (Lambda, EC2, VPC, S3, RDS, EventBridge, CloudWatch)", "GCP (GPU/TPU)"],
+        "Tools & Paradigms": ["Git", "GitHub", "VSCode", "Jupyter Notebook", "REST APIs", "CI/CD Pipelines", "GitHub Actions", "Docker", "Kubernetes", "Model Deployment", "MLOps", "pytest", "Power BI", "Figma", "Tableau", "Agile", "Project Management"],
+        "Cloud Platforms": ["AWS (Lambda, EC2, VPC, S3, RDS, EventBridge, CloudWatch)", "Azure", "Google Cloud (GPU, TPU)", "Databricks"],
         "Soft Skills": ["Communication", "teamwork", "adaptability", "problem-solving", "fast learner"]
     },
     certifications: [
@@ -252,7 +248,7 @@ const defaultData = {
 };
 
 // Initial State
-const DATA_VERSION = '2026-12f';
+const DATA_VERSION = '2026-12g';
 let portfolioData = (function () {
     try {
         if (localStorage.getItem('portfolioDataVersion') !== DATA_VERSION) {
